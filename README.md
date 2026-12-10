@@ -18,3 +18,16 @@ base64 DER) and lists every file's SHA-256. Published files never change content
 hash); only `repo.json` moves to the new list, so a cached copy of any file still matches its signature.
 
 All credit for the plugins goes to their authors; only the fix is ours.
+
+## Marks: intros and end credits
+
+`marks/<IMDb id>.json` says where the intro and the end credits of an episode are. [GeckoTV](https://github.com/Eldar7/geckotv)
+reads these files first, then public databases. The fields of a segment are those of
+[SkipDB](https://skipdb.tv): `imdb_id`, `media_type`, `season`, `episode`, `segment_type` (`intro`, `outro`),
+`start_ms`, `end_ms`, `duration_ms` (length of the file the mark was made on).
+
+Season and episode numbers are those of rezka, where the marks were made; other catalogs may number a series
+differently (each file says so in `numbering`). The marks are found by comparing the sound of neighbouring
+episodes and checked against frames.
+
+The files in `marks/` are available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
