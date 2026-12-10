@@ -1,0 +1,8 @@
+{
+    "name":  "GeckoTV plugins",
+    "description":  "Fixed builds of CloudStream extensions whose sites changed. Sources: the original repositories (repositoryUrl of each plugin).",
+    "manifestVersion":  1,
+    "pluginLists":  [
+                        "https://raw.githubusercontent.com/Eldar7/geckotv-plugins/main/plugins.json"
+                    ]
+}
