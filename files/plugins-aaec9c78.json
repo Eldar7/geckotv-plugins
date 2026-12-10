@@ -1,0 +1,44 @@
+[
+    {
+        "url":  "https://raw.githubusercontent.com/Eldar7/geckotv-plugins/main/files/OndaSpanish-101-3eb4d197.cs3",
+        "status":  1,
+        "version":  101,
+        "name":  "OndaSpanish",
+        "internalName":  "OndaSpanish",
+        "authors":  [
+                        "Kotlinsyd"
+                    ],
+        "description":  "The OndaSpanish source only, powered by the PlavioHD addon.",
+        "fileSize":  50277,
+        "repositoryUrl":  "https://github.com/kotlinsyd/plaviohd",
+        "language":  "en",
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "iconUrl":  "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
+        "apiVersion":  1,
+        "fileHash":  "sha256-3eb4d1977a5216aacf37f367ef699a32366af973c80f55fc019fe2c979d8b969"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/Eldar7/geckotv-plugins/main/files/CuevanaProvider-1501-4e5f78c1.cs3",
+        "status":  1,
+        "version":  1501,
+        "name":  "CuevanaProvider",
+        "internalName":  "CuevanaProvider",
+        "authors":  [
+                        "Stormunblessed"
+                    ],
+        "description":  "La clasica pagina de peliculas y series.",
+        "fileSize":  27854,
+        "repositoryUrl":  "https://github.com/redblacker8/storm-ext",
+        "language":  "mx",
+        "tvTypes":  [
+                        "TvSeries",
+                        "Movie"
+                    ],
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=cuevana3.me\u0026sz=%size%",
+        "apiVersion":  1,
+        "fileHash":  "sha256-4e5f78c14692da09ba54d79ee8a7751af8bb2e90c024732339cf56a24c26821b"
+    }
+]
