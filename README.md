@@ -21,7 +21,7 @@ All credit for the plugins goes to their authors; only the fix is ours.
 
 ## Marks: intros and end credits
 
-`marks/<IMDb id>.json` says where the intro and the end credits of an episode are. [GeckoTV](https://github.com/Eldar7/geckotv)
+`marks/<IMDb id>.json` says where the intro and the end credits of an episode are. GeckoTV
 reads these files first, then public databases. The fields of a segment are those of
 [SkipDB](https://skipdb.tv): `imdb_id`, `media_type`, `season`, `episode`, `segment_type` (`intro`, `outro`),
 `start_ms`, `end_ms`, `duration_ms` (length of the file the mark was made on).
