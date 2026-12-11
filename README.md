@@ -10,6 +10,7 @@ https://raw.githubusercontent.com/Eldar7/geckotv-plugins/main/repo.json
 | Plugin | Original | What is fixed |
 |---|---|---|
 | CuevanaProvider | [redblacker8/storm-ext](https://github.com/redblacker8/storm-ext) | episode pages moved to `/episodio/<name>-temporada-<s>-episodio-<e>`; the old path gave 404, so series had no links |
+| PelisplusHDProvider | [redblacker8/storm-ext](https://github.com/redblacker8/storm-ext) | embed69 asks an Altcha proof of work before Voe; the plugin solves it in one thread (about a minute on a slow TV box). In an app that offers a faster solver on every core (GeckoTV), the plugin uses it; in any other app the original loop runs unchanged |
 | OndaSpanish | [kotlinsyd/plaviohd](https://github.com/kotlinsyd/plaviohd) | asks the PlavioHD addon with languages (multi, es, mx) via the configure page's link form; the `/c/<token>` link carries none, the addon keeps only multi/en by default, so this Spanish-only source gave no streams |
 
 Versions are the original's version × 100 + our revision (15 → 1501), so an app keeps this build until a newer
