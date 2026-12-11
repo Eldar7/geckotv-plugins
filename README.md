@@ -30,4 +30,10 @@ Season and episode numbers are those of rezka, where the marks were made; other 
 differently (each file says so in `numbering`). The marks are found by comparing the sound of neighbouring
 episodes and checked against frames.
 
-The files in `marks/` are available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+The intro and credits files in `marks/` are available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+
+`marks/<IMDb id>.animals.json` lists the animals of each episode, `dict/animals.json` their names (ru, en, es),
+keyed by Wikidata id. The lists come from
+[Wikipedia](https://en.wikipedia.org/wiki/List_of_Wild_Kratts_episodes) and are under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); names are checked by hand. Episodes of one season can be
+numbered differently from one voice-over to another, so each episode says its number per voice (`voices`).

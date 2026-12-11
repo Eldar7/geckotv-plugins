@@ -1,0 +1,28 @@
+{
+  "title": "Wild Kratts",
+  "license": "CC BY-SA 4.0",
+  "source": "https://en.wikipedia.org/wiki/List_of_Wild_Kratts_episodes (column Animals)",
+  "voices": "keys of \"voices\" are rezka translator ids: they number the episodes differently",
+  "episodes": [
+    {"season": 5, "voices": {"56": 1, "59": 3}, "name": "Mystery of the North Pole Penguins?", "animals": ["Q161829", "Q186663", "Q216441", "Q33609", "Q26843", "Q571452", "Q771949", "Q5141254"]},
+    {"season": 5, "voices": {"56": 2, "59": 4}, "name": "Temple of Tigers", "animals": ["Q80952", "Q1194850", "Q229337", "Q121439", "Q81063", "Q672286"]},
+    {"season": 5, "voices": {"56": 3, "59": 5}, "name": "The Dhole Duplicator", "animals": ["Q132585", "Q80952", "Q1194850", "Q229337", "Q729553", "Q61865", "Q145016"]},
+    {"season": 5, "voices": {"56": 4, "59": 6}, "name": "The Cobra King", "animals": ["Q192754", "Q48186", "Q123862361", "Q2717201", "Q132585", "Q80952"]},
+    {"season": 5, "voices": {"56": 5, "59": 7}, "name": "Fire Salamander", "animals": ["Q26395", "Q2153396", "Q1357", "Q124378", "Q6145", "Q326976", "Q43375", "Q8332", "Q215887", "Q30535", "Q26559", "Q134301286", "Q26582", "Q27366"]},
+    {"season": 5, "voices": {"56": 6, "59": 8}, "name": "Cheeks the Hamster", "animals": ["Q208077", "Q8332", "Q204175", "Q26582"]},
+    {"season": 5, "voices": {"56": 7, "59": 9}, "name": "Wild Ponies", "animals": ["Q739739", "Q569170", "Q80066", "Q844839", "Q166111", "Q5254271"]},
+    {"season": 5, "voices": {"56": 8, "59": 10}, "name": "Elephant Brains!", "animals": ["Q133006", "Q36557", "Q741524", "Q11946202", "Q46212", "Q166111", "Q207836", "Q193327"]},
+    {"season": 5, "voices": {"56": 9, "59": 11}, "name": "Sloth Bear Suction", "animals": ["Q145016", "Q80952", "Q1194850", "Q546583", "Q30535"]},
+    {"season": 5, "voices": {"56": 10, "59": 12}, "name": "City Hoppers!", "animals": ["Q1919026", "Q651545", "Q42326"]},
+    {"season": 5, "voices": {"56": 11, "59": 13}, "name": "Blue Heron", "animals": ["Q333796", "Q536224", "Q844839", "Q498228"]},
+    {"season": 5, "voices": {"56": 12, "59": 14}, "name": "Choose Your Swordfish", "animals": ["Q164327", "Q882668", "Q1064635", "Q192158", "Q1145632"]},
+    {"season": 5, "voices": {"56": 13, "59": 15}, "name": "Komodo Dragon", "animals": ["Q4504", "Q930252", "Q790586", "Q1914208", "Q25332", "Q58697"]},
+    {"season": 5, "voices": {"56": 14, "59": 1}, "name": "Hero's Journey - Part 1", "animals": ["Q44064", "Q74371", "Q26843", "Q171004", "Q127216", "Q1866059", "Q41407", "Q431981", "Q122783", "Q18498", "Q322145", "Q327028", "Q528764", "Q35517", "Q80066"], "whole_story": true},
+    {"season": 5, "voices": {"56": 15, "59": 2}, "name": "Hero's Journey - Part 2", "animals": ["Q44064", "Q74371", "Q26843", "Q171004", "Q127216", "Q1866059", "Q41407", "Q431981", "Q122783", "Q18498", "Q322145", "Q327028", "Q528764", "Q35517", "Q80066"], "whole_story": true},
+    {"season": 5, "voices": {"56": 16, "59": 16}, "name": "Creepy Creatures! - Part 1", "animals": ["Q617000", "Q190691", "Q897314", "Q178089", "Q200400", "Q320665", "Q134964", "Q499461", "Q518838", "Q35694", "Q388032", "Q186778", "Q207058", "Q4504", "Q18498", "Q206948", "Q821026", "Q746127", "Q2998807", "Q337509"], "whole_story": true},
+    {"season": 5, "voices": {"56": 17, "59": 20}, "name": "Hercules: The Giant Beetle", "animals": ["Q503799", "Q1340892", "Q388032", "Q54087553", "Q25312"]},
+    {"season": 5, "voices": {"56": 18, "59": 18}, "name": "The Fourth Bald Eagle", "animals": ["Q127216", "Q122783", "Q44064", "Q25332", "Q576762"]},
+    {"season": 5, "voices": {"56": 19, "59": 19}, "name": "The Erminator", "animals": ["Q25345", "Q282687", "Q930712", "Q81063", "Q199758"]},
+    {"season": 5, "voices": {"56": 20, "59": 17}, "name": "Creepy Creatures! - Part 2", "animals": ["Q617000", "Q190691", "Q897314", "Q178089", "Q200400", "Q320665", "Q134964", "Q499461", "Q518838", "Q35694", "Q388032", "Q186778", "Q207058", "Q4504", "Q18498", "Q206948", "Q821026", "Q746127", "Q2998807", "Q337509"], "whole_story": true}
+  ]
+}
